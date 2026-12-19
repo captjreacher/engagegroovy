@@ -7,7 +7,7 @@ The original static site and repository state are retained at the annotated Git 
 ## Before production release
 
 - Set the verified auction listing URL in `site/assets/holding-config.js`. The purchase button remains disabled until `auctionUrl` is supplied.
-- Add the supplied, authentic MaximisedAI combined branding strip to `site/assets/` and update the footer to use that asset. It was not present in this checkout, so the current footer is a text-only placeholder and does not recreate the required gradient/logo strip.
+- The footer uses the authentic `site/assets/poweredby-maxai.PNG` branding strip from the repository. The Learn more link remains alongside it.
 - The ChatGPT business registration, AI readiness assessment, and tradie package tiles use the URLs supplied by the user. The small-business website tile has been removed. Verify the destinations from a network that can reach maximisedai.com before production release.
 - Compare colours, typography, and service tiles against maximisedai.com. That site was unreachable under this environment's current network policy.
 

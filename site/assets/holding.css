@@ -260,24 +260,14 @@ h3 {
 
 .brand-strip-slot {
   display: flex;
-  align-items: baseline;
-  gap: 13px;
+  align-items: center;
+  min-width: 0;
 }
 
-.footer-brand {
-  color: var(--text);
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: -0.05em;
-}
-
-.footer-brand span {
-  color: var(--orange-light);
-}
-
-.footer-tagline {
-  color: var(--muted);
-  font-size: 0.71rem;
+.brand-strip-slot img {
+  display: block;
+  width: min(288px, 100%);
+  height: auto;
 }
 
 .learn-more {
