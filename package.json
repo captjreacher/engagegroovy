@@ -4,6 +4,7 @@
   "description": "EngageGroovy event-driven agent workflow repository with constitution, routing, and support intake governance.",
   "main": "export.js",
   "scripts": {
+    "deploy": "wrangler deploy",
     "import:cpanel-live": "node scripts/import-cpanel-live.js",
     "preview": "node scripts/preview-site.js",
     "verify:contact-form": "node scripts/verify-contact-form.js",
@@ -26,6 +27,7 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "wrangler": "^4.123.0"
   }
 }
