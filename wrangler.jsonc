@@ -2,12 +2,6 @@
   "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
   "name": "engagegroovy",
   "compatibility_date": "2026-12-20",
-  "routes": [
-    {
-      "pattern": "engagegroovy.com/*",
-      "zone_name": "engagegroovy.com"
-    }
-  ],
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"
