@@ -62,6 +62,7 @@ a:focus-visible {
 
 .domain-panel {
   max-width: 590px;
+  container-type: inline-size;
   padding-bottom: 14px;
 }
 
@@ -100,11 +101,17 @@ p {
 
 h1 {
   margin-bottom: 21px;
-  font-size: clamp(2.7rem, 5.5vw, 4.6rem);
+  font-size: clamp(1.5rem, 4vw, 3.5rem);
   font-weight: 600;
   letter-spacing: -0.075em;
   line-height: 0.98;
   white-space: nowrap;
+}
+
+@supports (font-size: 1cqi) {
+  h1 {
+    font-size: clamp(1.5rem, 9.4cqi, 3.5rem);
+  }
 }
 
 .domain-suffix {
@@ -298,10 +305,6 @@ h3 {
     padding-bottom: 0;
   }
 
-  h1 {
-    font-size: clamp(2.7rem, 11vw, 4.1rem);
-  }
-
   .services-heading {
     margin-bottom: 14px;
   }
@@ -319,10 +322,6 @@ h3 {
 
   .service-tile {
     padding: 17px 16px 16px;
-  }
-
-  h1 {
-    font-size: clamp(1.95rem, 8vw, 2.25rem);
   }
 
   .site-footer {
