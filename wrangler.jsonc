@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "engagegroovy",
+  "compatibility_date": "2025-03-01",
+  "routes": [
+    {
+      "pattern": "engagegroovy.com/*",
+      "zone_name": "engagegroovy.com"
+    }
+  ],
+  "assets": {
+    "directory": "./site"
+  }
+}

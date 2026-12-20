@@ -6,6 +6,12 @@
 
 All files in `site/` are deployed directly to cPanel at `/home/engaemyx/public_html`
 
+## Cloudflare Worker
+
+`wrangler.jsonc` configures the Worker route `engagegroovy.com/*` to serve static assets from `./site`. This makes `site/index.html` the root page while preserving the other site files for their existing paths. In Cloudflare Workers Builds, select this repository and set the build command to `npx wrangler deploy`; Wrangler reads the repository config and uploads `site/` as the Worker assets.
+
+If the Worker already has a different service name, keep its existing name in the Cloudflare dashboard or update the `name` in `wrangler.jsonc` to match before connecting the build. A successful Git push updates the source but does not publish the Worker unless the Cloudflare Git build is connected and enabled.
+
 ## Architecture
 
 ```
