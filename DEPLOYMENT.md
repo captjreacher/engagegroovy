@@ -8,9 +8,9 @@ All files in `site/` are deployed directly to cPanel at `/home/engaemyx/public_h
 
 ## Cloudflare Worker
 
-`wrangler.jsonc` configures the Worker route `engagegroovy.com/*` to serve static assets from `./site`. This makes `site/index.html` the root page while preserving the other site files for their existing paths. In Cloudflare Workers Builds, select this repository and set the build command to `npx wrangler deploy`; Wrangler reads the repository config and uploads `site/` as the Worker assets.
+`wrangler.jsonc` configures the Worker route `engagegroovy.com/*` to serve static assets from `./site`. This makes `site/index.html` the root page while preserving the other site files for their existing paths. The GitHub Actions workflow `.github/workflows/deploy-cloudflare-worker.yml` deploys the Worker on pushes to `main` that change the site or Worker config, and supports manual runs.
 
-If the Worker already has a different service name, keep its existing name in the Cloudflare dashboard or update the `name` in `wrangler.jsonc` to match before connecting the build. A successful Git push updates the source but does not publish the Worker unless the Cloudflare Git build is connected and enabled.
+Configure the GitHub Actions secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts edit permission) and `CLOUDFLARE_ACCOUNT_ID` before running the workflow. If the existing Worker has a different service name, update the `name` in `wrangler.jsonc` to match before deployment.
 
 ## Architecture
 
